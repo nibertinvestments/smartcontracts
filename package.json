@@ -1,7 +1,7 @@
 {
-  "name": "aetherweb3-token-creator",
-  "version": "1.0.0",
-  "description": "A comprehensive DeFi platform for Aetherweb3 ecosystem including Token Creator and Modular Contracts System",
+  "name": "@nibertinvestments/smartcontracts",
+  "version": "1.0.0-beta.1",
+  "description": "Advanced DeFi ecosystem with modular smart contracts, AMM functionality, governance, and sophisticated MEV protection for multi-chain deployment",
   "main": "index.js",
   "scripts": {
     "compile": "npx hardhat compile",
@@ -29,21 +29,40 @@
     "lint:fix": "npx solhint 'contracts/**/*.sol' --fix",
     "format": "npx prettier --write 'contracts/**/*.sol' 'test/**/*.sol' 'scripts/**/*.js'",
     "size": "npx hardhat size-contracts",
-    "console": "npx hardhat console"
+    "console": "npx hardhat console",
+    "security": "npx slither .",
+    "analyze": "npx mythx analyze",
+    "docs": "npx hardhat docgen",
+    "typechain": "npx hardhat typechain"
   },
   "keywords": [
     "ethereum",
     "smart-contracts",
     "defi",
-    "token-creator",
+    "amm",
+    "automated-market-maker",
     "modular-contracts",
+    "token-creator",
+    "governance",
+    "dao",
+    "staking",
+    "mev-protection",
+    "oracle",
+    "treasury",
+    "multi-chain",
     "erc20",
     "solidity",
     "hardhat",
-    "aetherweb3"
+    "openzeppelin",
+    "aetherweb3",
+    "nibertinvestments"
   ],
-  "author": "Aetherweb3",
-  "license": "MIT",
+  "author": {
+    "name": "Nibert Investments",
+    "email": "dev@nibertinvestments.com",
+    "url": "https://nibertinvestments.com"
+  },
+  "license": "GPL-2.0-or-later",
   "devDependencies": {
     "@nomicfoundation/hardhat-chai-matchers": "^2.0.0",
     "@nomicfoundation/hardhat-ethers": "^3.0.0",
@@ -76,14 +95,33 @@
     "@openzeppelin/contracts": "^5.0.0"
   },
   "engines": {
-    "node": ">=16.0.0"
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/aetherweb3/token-creator.git"
+    "url": "https://github.com/nibertinvestments/smartcontracts.git"
   },
   "bugs": {
-    "url": "https://github.com/aetherweb3/token-creator/issues"
+    "url": "https://github.com/nibertinvestments/smartcontracts/issues"
   },
-  "homepage": "https://github.com/aetherweb3/token-creator#readme"
+  "homepage": "https://github.com/nibertinvestments/smartcontracts#readme",
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/nibertinvestments"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "contracts/",
+    "interfaces/",
+    "libraries/",
+    "scripts/",
+    "hardhat.config.js",
+    "README.md",
+    "CONTRIBUTING.md",
+    "SECURITY.md",
+    "copilot-instructions.md"
+  ]
 }
